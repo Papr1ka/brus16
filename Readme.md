@@ -52,6 +52,10 @@ Currently supported FPGA boards:
 - [Tang Nano 20K](https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/nano-20k.html).
 - [Tang Primer 25K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-25k/primer-25k.html).
 
+> Do not rely on the board to provide power when using HDMI-to-VGA adapters without their own power supply;
+> this can cause problems with video and audio output.
+
+
 Board specific files are:
 - src/brus16_top.sv (ELVDS instantination for HDMI)
 - src/pll_generic.sv
